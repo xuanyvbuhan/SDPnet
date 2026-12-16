@@ -1,53 +1,63 @@
-# Python
+# Python and local environments
 __pycache__/
 *.py[cod]
-*$py.class
-.Python
-build/
-dist/
-*.egg-info/
-.venv/
+.venv*/
 venv/
 env/
-
-# Editors and operating systems
-.vscode/
-.idea/
-.DS_Store
-Thumbs.db
-desktop.ini
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.ipynb_checkpoints/
 
 # Datasets and derived arrays
+data/
+datasets/
+multi_sensor_landcover_classification/
 *.tif
 *.tiff
 *.jp2
 *.npy
 *.npz
 *.memmap
-data/
-datasets/
+*.zip
+*.tar
+*.tar.gz
 
-# Checkpoints and pretrained weights
+# Checkpoints, training output and evaluation records
+weights/
 checkpoints/
 pretrains/
+runs/
+outputs/
+logs/
+wandb/
 *.pt
 *.pth
 *.ckpt
 *.safetensors
 *.onnx
 *.bin
-
-# Experiment outputs and logs
-outputs/
-runs/
-logs/
 *.log
 *.csv
 *.jsonl
+protocol.json
+selection.json
+target.json
 
-# Local secrets and machine configuration
+# Local settings and credentials
 .env
 .env.*
 !.env.example
 credentials.json
 secrets.*
+*.pem
+*.key
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

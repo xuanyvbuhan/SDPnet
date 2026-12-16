@@ -1,6 +1,5 @@
-# Install a PyTorch build matching your CUDA/CPU environment first.
+# Python 3.12. Install the appropriate PyTorch wheel first for CUDA.
+torch==2.7.1
 transformers==4.51.3
-numpy
-scipy
-tifffile
-rasterio
+numpy>=1.26,<3
+tifffile>=2024.5.22
