@@ -1,0 +1,6 @@
+# Install a PyTorch build matching your CUDA/CPU environment first.
+transformers==4.51.3
+numpy
+scipy
+tifffile
+rasterio
