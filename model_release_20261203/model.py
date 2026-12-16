@@ -1,9 +1,4 @@
-"""项目二：非完备光学–SAR 地物分割。独立 PyTorch 实现；不依赖旧项目。
 
-forward(optical, sar) 返回概率、路由权重和两位专家的输出。
-training_loss(optical, sar, target) 额外训练有界退化支路。
-约定：输入是已配准、按源训练统计标准化的 BCHW 浮点张量。
-"""
 import math
 from typing import Optional, Sequence
 
